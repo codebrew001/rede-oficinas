@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="Encontre oficinas comunitárias e compartilhe seu talento como voluntário.">
+    <title>Rede de Oficinas — talento que aproxima</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Rede de Oficinas, início">
+        <span class="brand-mark" aria-hidden="true">r.</span>
+        <span>rede<span class="brand-light">deoficinas</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#oficinas">Explorar oficinas</a>
+        <a href="#sobre">Como funciona</a>
+        <button class="button button-small button-outline" type="button" data-open-workshop>Criar oficina <span aria-hidden="true">↗</span></button>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Uma ideia local pode reunir muita gente</p>
+          <h1 id="hero-title">Talento compartilhado <span>muda o bairro.</span></h1>
+          <p class="hero-description">Descubra oficinas perto de você. Ou coloque uma ideia em movimento e encontre quem queira construir junto.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#oficinas">Encontrar uma oficina <span aria-hidden="true">↓</span></a>
+            <button class="button button-text" type="button" data-open-workshop>Quero oferecer uma <span aria-hidden="true">↗</span></button>
+          </div>
+          <div class="hero-note"><span class="note-avatars" aria-hidden="true"><i>M</i><i>A</i><i>J</i></span><span>Feito com a comunidade, para a comunidade.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustração de pessoas reunidas em uma oficina">
+          <div class="art-sun"></div>
+          <div class="art-card art-card-top"><span class="art-icon">✳</span><span>ideias que<br>se encontram</span></div>
+          <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+          <div class="art-table"></div>
+          <div class="person person-one"><div class="head"></div><div class="body"></div><div class="arm"></div></div>
+          <div class="person person-two"><div class="head"></div><div class="body"></div><div class="arm"></div></div>
+          <div class="person person-three"><div class="head"></div><div class="body"></div><div class="arm"></div></div>
+          <div class="art-plant"><span></span><span></span><span></span></div>
+          <div class="art-caption"><span>APRENDER</span><b>+</b><span>COMPARTILHAR</span></div>
+        </div>
+      </section>
+
+      <section class="intro-strip" id="sobre" aria-label="Sobre a Rede de Oficinas">
+        <div><span class="strip-number">01</span><p>Ideias ganham forma<br><strong>em encontros reais.</strong></p></div>
+        <div><span class="strip-number">02</span><p>Voluntários encontram<br><strong>um jeito de contribuir.</strong></p></div>
+        <div><span class="strip-number">03</span><p>Conhecimentos circulam<br><strong>por todo o bairro.</strong></p></div>
+      </section>
+
+      <section class="workshops-section" id="oficinas" aria-labelledby="workshops-title">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow-muted">ENCONTRE SEU PRÓXIMO ENCONTRO</p><h2 id="workshops-title">Oficinas abertas <span class="heading-count" id="workshop-count">0</span></h2></div>
+          <p class="section-aside">Uma habilidade sua pode ser<br>o começo de algo para alguém.</p>
+        </div>
+        <div class="filters" role="search">
+          <label class="search-box"><span aria-hidden="true">⌕</span><span class="visually-hidden">Buscar oficinas</span><input id="search-input" type="search" placeholder="Buscar por tema, bairro ou habilidade"></label>
+          <label class="select-box"><span class="visually-hidden">Filtrar por categoria</span><select id="category-filter"><option value="">Todas as áreas</option><option>Arte e cultura</option><option>Bem-estar</option><option>Educação</option><option>Meio ambiente</option><option>Tecnologia</option><option>Outros</option></select><span aria-hidden="true">⌄</span></label>
+        </div>
+        <p class="demo-notice"><span aria-hidden="true">i</span> Oficinas de exemplo ajudam a conhecer a página. Novas publicações ficam salvas neste navegador.</p>
+        <div class="workshop-grid" id="workshop-list" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>Nenhuma oficina encontrada. Tente outro tema ou crie uma nova oportunidade.</p>
+        <div class="section-footer"><span>Tem uma habilidade para compartilhar?</span><button class="button button-text" type="button" data-open-workshop>Publique uma oficina <span aria-hidden="true">↗</span></button></div>
+      </section>
+
+      <section class="callout" aria-label="Convite para participar">
+        <div class="callout-mark" aria-hidden="true">✳</div>
+        <div><p class="eyebrow">A PRÓXIMA IDEIA PODE SER SUA</p><h2>O que você gostaria<br>de ensinar ao bairro?</h2></div>
+        <button class="button button-light" type="button" data-open-workshop>Começar uma oficina <span aria-hidden="true">↗</span></button>
+      </section>
+    </main>
+
+    <footer class="site-footer"><a class="brand brand-footer" href="#inicio"><span class="brand-mark" aria-hidden="true">r.</span><span>rede<span class="brand-light">deoficinas</span></span></a><span>Conhecimento bom é conhecimento compartilhado.</span><a href="#inicio">Voltar ao início ↑</a></footer>
+
+    <dialog class="dialog" id="workshop-dialog" aria-labelledby="workshop-dialog-title">
+      <form class="dialog-form" id="workshop-form">
+        <div class="dialog-heading"><div><p class="eyebrow eyebrow-muted">NOVA OPORTUNIDADE</p><h2 id="workshop-dialog-title">Crie uma oficina</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Fechar">×</button></div>
+        <p class="dialog-intro">Conte o que você quer compartilhar e de que ajuda precisa.</p>
+        <label class="field">Nome da oficina<input name="title" required maxlength="80" placeholder="Ex.: Fotografia com celular"></label>
+        <label class="field">Sobre a oficina<textarea name="description" required maxlength="300" rows="3" placeholder="O que as pessoas vão aprender ou fazer?"></textarea></label>
+        <div class="field-row">
+          <label class="field">Área<select name="category" required><option value="" disabled selected>Selecione</option><option>Arte e cultura</option><option>Bem-estar</option><option>Educação</option><option>Meio ambiente</option><option>Tecnologia</option><option>Outros</option></select></label>
+          <label class="field">Data<input name="date" type="date" required></label>
+        </div>
+        <div class="field-row">
+          <label class="field">Horário<input name="time" type="time" required></label>
+          <label class="field">Duração<select name="duration" required><option>1 hora</option><option>1h30</option><option>2 horas</option><option>3 horas</option><option>Outro</option></select></label>
+        </div>
+        <label class="field">Endereço e bairro<input name="location" required maxlength="100" placeholder="Ex.: Centro comunitário, Vila Nova"></label>
+        <div class="field-row">
+          <label class="field">Público-alvo<input name="audience" required maxlength="80" placeholder="Ex.: Jovens e adultos"></label>
+          <label class="field">Voluntário que procura<input name="volunteerRole" required maxlength="80" placeholder="Ex.: Apoio na organização"></label>
+        </div>
+        <label class="field">Contato da associação<input name="contact" type="email" required maxlength="100" placeholder="email@exemplo.com"></label>
+        <p class="local-note">Esta publicação será salva apenas neste navegador.</p>
+        <div class="dialog-actions"><button class="button button-outline" type="button" data-close-dialog>Cancelar</button><button class="button button-primary" type="submit">Publicar oficina <span aria-hidden="true">↗</span></button></div>
+      </form>
+    </dialog>
+
+    <dialog class="dialog dialog-narrow" id="volunteer-dialog" aria-labelledby="volunteer-dialog-title">
+      <form class="dialog-form" id="volunteer-form">
+        <div class="dialog-heading"><div><p class="eyebrow eyebrow-muted">FAÇA PARTE</p><h2 id="volunteer-dialog-title">Quero ajudar</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Fechar">×</button></div>
+        <p class="dialog-intro" id="volunteer-context"></p>
+        <label class="field">Seu nome<input name="name" required maxlength="80" autocomplete="name" placeholder="Como podemos chamar você?"></label>
+        <label class="field">Seu e-mail<input name="email" type="email" required maxlength="100" autocomplete="email" placeholder="voce@exemplo.com"></label>
+        <label class="field">Como você pode contribuir?<textarea name="message" required maxlength="250" rows="3" placeholder="Conte brevemente sobre seu interesse ou experiência"></textarea></label>
+        <p class="local-note">Sua inscrição fica guardada apenas neste navegador. Combine os próximos passos diretamente com a associação pelo contato divulgado na oficina.</p>
+        <div class="dialog-actions"><button class="button button-outline" type="button" data-close-dialog>Cancelar</button><button class="button button-primary" type="submit">Enviar inscrição <span aria-hidden="true">↗</span></button></div>
+      </form>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
